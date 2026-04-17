@@ -1,0 +1,75 @@
+# LibreChat configuration
+# Full reference: https://www.librechat.ai/docs/configuration/librechat_yaml
+# Example: librechat.example.yaml
+
+# Required — schema version
+version: 1.3.8
+
+# Enable config caching
+cache: true
+
+interface:
+  peoplePicker:
+    users: false
+    groups: false
+    roles: false
+  marketplace:
+    use: false
+  multiConvo: false
+  bookmarks: false
+  presets: false
+  parameters: false
+  fileSearch: false
+  fileCitations: false
+  prompts:
+    use: false
+    create: false
+    share: false
+    public: false
+  agents:
+    use: false
+    create: false
+    share: false
+    public: false
+
+memory:
+  disabled: true
+
+fileConfig:
+  endpoints:
+    default:
+      disabled: true
+    anthropic:
+      disabled: true
+    agents:
+      disabled: true
+
+# ---------------------------------------------------------------------------
+# Add sections below as needs arise. Examples:
+#
+# endpoints:
+#   custom:
+#     - name: "OpenRouter"
+#       apiKey: "${OPENROUTER_API_KEY}"
+#       baseURL: "https://openrouter.ai/api/v1"
+#       models:
+#         default: ["anthropic/claude-sonnet-4"]
+#         fetch: true
+#       titleConvo: true
+#       titleModel: "anthropic/claude-haiku-4"
+#       modelDisplayLabel: "OpenRouter"
+#
+# mcpServers:
+#   myServer:
+#     command: "npx"
+#     args: ["-y", "@modelcontextprotocol/server-filesystem", "/tmp"]
+#
+# modelSpecs:
+#   list:
+#     - name: "claude-opus-default"
+#       label: "Claude Opus 4.7"
+#       default: true
+#       preset:
+#         endpoint: "anthropic"
+#         model: "claude-opus-4-7"
+#         promptPrefix: "You are a concise, direct assistant."
